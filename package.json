@@ -3,6 +3,7 @@
   "productName": "Daftar",
   "version": "0.3.0",
   "private": true,
+  "license": "MIT",
   "description": "Block-based notes app with Arabic and RTL support",
   "main": "out/main/index.js",
   "scripts": {

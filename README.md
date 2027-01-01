@@ -92,3 +92,7 @@ npm start
 - `docs/NOTEPAD_ANALYSIS.md`: تحليل مفكرة ويندوز.
 
 مبني بـ Electron وReact وTypeScript وTipTap.
+
+## الرخصة
+
+[MIT](LICENSE): يمكنك استخدام الكود وتعديله ونشره، بشرط إبقاء نص الرخصة وحقوق النشر.
