@@ -1,0 +1,76 @@
+{
+  "name": "daftar",
+  "productName": "Daftar",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Block-based notes app with Arabic and RTL support",
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests/e2e.mjs",
+    "dist": "electron-vite build && electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.2",
+    "@fontsource-variable/noto-sans-arabic": "^6.0.1",
+    "@tiptap/core": "^3.35.4",
+    "@tiptap/extension-code-block-lowlight": "^3.35.4",
+    "@tiptap/extension-details": "^3.35.4",
+    "@tiptap/extension-drag-handle": "^3.35.4",
+    "@tiptap/extension-drag-handle-react": "^3.35.4",
+    "@tiptap/extension-image": "^3.35.4",
+    "@tiptap/extension-list": "^3.35.4",
+    "@tiptap/extension-placeholder": "^3.35.4",
+    "@tiptap/extension-table": "^3.35.4",
+    "@tiptap/extension-text-align": "^3.35.4",
+    "@tiptap/markdown": "^3.35.4",
+    "@tiptap/pm": "^3.35.4",
+    "@tiptap/react": "^3.35.4",
+    "@tiptap/starter-kit": "^3.35.4",
+    "@tiptap/suggestion": "^3.35.4",
+    "emojibase-data": "^18.0.0",
+    "lowlight": "^3.3.0",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "build": {
+    "appId": "app.daftar.notes",
+    "productName": "Daftar",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "out/**",
+      "package.json",
+      "build/icon.png",
+      "!node_modules"
+    ],
+    "win": {
+      "icon": "build/icon.png",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "include": "build/installer.nsh",
+      "artifactName": "Daftar-Setup.${ext}"
+    }
+  }
+}
